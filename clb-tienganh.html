@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CLB Tiếng Anh – THPT Cửa Tùng</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+    }
+
+    body {
+      background: #f6f2ec;
+      color: #333;
+    }
+
+    /* ===== HEADER ===== */
+    header {
+      background: #fff;
+      border-bottom: 3px solid #c0392b;
+      padding: 16px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      color: #c0392b;
+      font-size: 22px;
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #c0392b;
+    }
+
+    /* ===== BANNER ===== */
+    .banner {
+      height: 260px;
+      background: url("https://thptcuatung.quangtri.edu.vn/upload/40216/fck/thanhhongck/2024_12_11_11_17_3411.jpg")
+                  center / cover no-repeat;
+    }
+
+    /* ===== CONTENT ===== */
+    .content {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px;
+    }
+
+    .content h2 {
+      color: #1e3799;
+      margin-bottom: 24px;
+      font-size: 30px;
+      text-align: center;
+    }
+
+    .box {
+      background: #fff;
+      padding: 22px;
+      border-radius: 14px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      margin-bottom: 28px;
+    }
+
+    .box h3 {
+      color: #c0392b;
+      margin-bottom: 12px;
+    }
+
+    ul {
+      padding-left: 20px;
+      line-height: 1.7;
+    }
+
+    ul li {
+      margin-bottom: 8px;
+    }
+
+    /* ===== GALLERY (2 TRÊN – 2 DƯỚI) ===== */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-top: 10px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    /* ===== VIDEO ===== */
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      margin-bottom: 20px;
+    }
+
+    .video-wrapper iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+      border-radius: 12px;
+    }
+
+    /* ===== LIÊN HỆ ===== */
+    .contact {
+      text-align: center;
+      background: linear-gradient(135deg, #3498db, #1e3799);
+      color: #fff;
+    }
+
+    .contact p {
+      margin-bottom: 14px;
+      font-size: 16px;
+    }
+
+    .contact a {
+      display: inline-block;
+      padding: 12px 22px;
+      background: #fff;
+      color: #1e3799;
+      font-weight: bold;
+      border-radius: 30px;
+      text-decoration: none;
+    }
+
+    .contact a:hover {
+      background: #f1c40f;
+      color: #333;
+    }
+
+    .back {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 18px;
+      background: #3498db;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+    }
+
+    .back:hover {
+      background: #1e3799;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      color: #777;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>🎓 Câu Lạc Bộ THPT Cửa Tùng</h1>
+  <nav>
+    <a href="index.html">Trang chủ</a>
+  </nav>
+</header>
+
+<section class="banner"></section>
+
+<section class="content">
+  <h2>CLB TIẾNG ANH</h2>
+
+  <!-- MỤC TIÊU (GIỮ NGUYÊN) -->
+  <div class="box">
+    <h3>🎯 Mục tiêu</h3>
+    <ul>
+      <li>Nâng cao năng lực giao tiếp tiếng Anh và sự tự tin cho học sinh.</li>
+      <li>Tạo môi trường học tập, trao đổi và rèn luyện các kỹ năng nghe, nói, đọc, viết.</li>
+      <li>Giúp học sinh mở rộng hiểu biết văn hóa và tăng khả năng hội nhập.</li>
+    </ul>
+  </div>
+
+  <!-- ĐỐI TƯỢNG -->
+  <div class="box">
+    <h3>👥 Đối tượng tham gia</h3>
+    <p>Mọi học sinh yêu thích tiếng Anh, không yêu cầu trình độ ban đầu.</p>
+  </div>
+
+  <!-- HOẠT ĐỘNG (GIỮ NGUYÊN) -->
+  <div class="box">
+    <h3>📌 Hoạt động nổi bật</h3>
+    <ul>
+     <li>
+      <a href="https://thptcuatung.quangtri.edu.vn/tin-tuc-su-kien/cac-hoat-dong-cua-truong/cau-lac-bo-tieng-anh-truong-thpt-cua-tung-da-to-chuc-thanh-cong-hoat-dong-ngoai-khoa-english-singing-contest-.html?categoryId=2720544"
+         target="_blank">
+        Ngoại khóa “English Singing Contest” năm học 2023–2024
+      </a>
+    </li>    
+     <li>
+      <a href="https://thptcuatung.quangtri.edu.vn/tin-tuc-su-kien/cac-hoat-dong-cua-truong/cau-lac-bo-tieng-anh-truong-thpt-cua-tung-to-chuc-thanh-cong-hoat-dong-ngoai-khoa-english-speaking-contest-.html?categoryId=2720544"
+         target="_blank">
+        Ngoại khóa “English Speaking Contest” năm học 2024–2025
+      </a>
+    </li>    	
+     <li>
+      <a href="https://thptcuatung.quangtri.edu.vn/tin-tuc-su-kien/cau-lac-bo-tieng-anh-truong-thpt-cua-tung-to-chuc-thanh-cong-hoat-dong-ngoai-khoa-english-speaking-contest-..html?categoryId=2720544"
+         target="_blank">
+        Ngoại khóa “English Speaking Contest” năm học 2025–2026
+      </a>
+    </li>   
+      <li>Hội thi các câu lạc bộ, đội, nhóm Tiếng Anh tỉnh Quảng Trị lần thứ III, năm 2024</li>
+      <li>Hội thi các câu lạc bộ, đội, nhóm Tiếng Anh tỉnh Quảng Trị lần thứ IV, năm 2025</li>
+    </ul>
+  </div>
+
+  <!-- HÌNH ẢNH (2 TRÊN – 2 DƯỚI) -->
+  <div class="box">
+    <h3>🖼️ Hình ảnh hoạt động</h3>
+    <div class="gallery">
+      <img src="https://thptcuatung.quangtri.edu.vn/upload/40216/fck/thanhhongck/2025_12_12_12_39_387.jpg">
+      <img src="https://thptcuatung.quangtri.edu.vn/upload/40216/fck/thanhhongck/2025_12_12_12_39_389.jpg">
+      <img src="https://thptcuatung.quangtri.edu.vn/upload/40216/fck/thanhhongck/2024_12_11_11_17_3411.jpg">
+      <img src="https://thptcuatung.quangtri.edu.vn/upload/40216/fck/thanhhongck/2024_12_11_11_17_3722.png">
+    </div>
+  </div>
+
+  <!-- VIDEO -->
+  <div class="box">
+    <h3>🎥 Video dự thi</h3>
+
+    <div class="video-wrapper">
+      <iframe src="https://www.facebook.com/plugins/video.php?href=https://www.facebook.com/reel/2724341277713093/&show_text=false" allowfullscreen></iframe>
+    </div>
+
+    <div class="video-wrapper">
+      <iframe src="https://www.facebook.com/plugins/video.php?href=https://www.facebook.com/reel/1794883444580159/&show_text=false" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <!-- LIÊN HỆ -->
+  <div class="box contact">
+    <h3>📞 Liên hệ tham gia câu lạc bộ</h3>
+    <p>Nhắn tin trực tiếp cho CLB Tiếng Anh THPT Cửa Tùng để đăng ký tham gia.</p>
+    <a href="https://www.facebook.com/profile.php?id=100057499816168" target="_blank">
+      👉 Liên hệ qua Facebook
+    </a>
+  </div>
+
+  <a href="index.html" class="back">← Quay lại trang chủ</a>
+</section>
+
+<footer>
+  © 2026 – CLB Tiếng Anh | THPT Cửa Tùng
+</footer>
+
+</body>
+</html>
